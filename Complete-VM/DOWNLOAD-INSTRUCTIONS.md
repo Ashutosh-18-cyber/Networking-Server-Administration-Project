@@ -30,7 +30,7 @@ The download package contains:
 
 
 
-\*\*\[📥 Download Complete VMware Project](https://drive.google.com/drive/folders/1UqEiv\_HlSuaw5t8ep7HMZ5cvGcMBTYv3?usp=sharing) \*\*
+\*\*\[📥 Download Complete VMware Project]https://drive.google.com/drive/folders/1UqEiv_HlSuaw5t8ep7HMZ5cvGcMBTYv3?usp=sharing \*\*
 
 
 
