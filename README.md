@@ -138,15 +138,7 @@ Networking-Project-GitHub/
 │
 ├── README.md
 │
-├── Commands/
-│
 ├── Complete-VM/
-│
-├── Configuration/
-│
-├── Documentation/
-│
-├── Network-Diagrams/
 │
 └── Project-Report/
     └── Networking_Project_Report_Final.pdf
