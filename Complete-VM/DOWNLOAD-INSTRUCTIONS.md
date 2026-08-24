@@ -90,5 +90,4 @@ network diagrams, and testing procedures, refer to:
 
 
 
-\*\*\[📘 Project Report](../Project-Report/Networking\_Project\_Report\_Final.pdf)\*\*
-
+[📘 Open Project Report](../Project-Report/Networking_Project_Report (1).pdf)
